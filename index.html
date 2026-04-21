@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <!-- Feather Icons CDN -->
+  <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body>
+
+  <!-- ═══════════════════════════ ANIMATED BG ═══════════════════════════ -->
+  <div class="bg-orbs">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="orb orb-4"></div>
+  </div>
+
+  <!-- ═══════════════════════════ NAVBAR ═══════════════════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-brand">My Portfolio</div>
+    <ul class="nav-links">
+      <li>
+        <a href="#home" class="nav-link active">
+          <i data-feather="home"></i>
+          <span>Home</span>
+        </a>
+      </li>
+      <li>
+        <a href="#about" class="nav-link">
+          <i data-feather="user"></i>
+          <span>About</span>
+        </a>
+      </li>
+      <li>
+        <a href="#academics" class="nav-link">
+          <i data-feather="award"></i>
+          <span>Academics</span>
+        </a>
+      </li>
+      <li>
+        <a href="#projects" class="nav-link">
+          <i data-feather="code"></i>
+          <span>Projects</span>
+        </a>
+      </li>
+      <li>
+        <a href="#hobbies" class="nav-link">
+          <i data-feather="heart"></i>
+          <span>Hobbies</span>
+        </a>
+      </li>
+      <li>
+        <a href="#contact" class="nav-link">
+          <i data-feather="mail"></i>
+          <span>Contact</span>
+        </a>
+      </li>
+    </ul>
+    <button class="nav-toggle" id="navToggle">
+      <i data-feather="menu"></i>
+    </button>
+  </nav>
+
+  <!-- ═══════════════════════════ HOME ════════════════════════════════ -->
+  <section id="home" class="section hero-section">
+    <div class="hero-content">
+      <p class="hero-greeting">Hello, I'm</p>
+      <h1 class="hero-name">Malavika M.T</h1>
+      <p class="hero-title">Computer Science Student</p>
+      <p class="hero-tagline">It gets <i>Better</i></p>
+      <div class="hero-cta">
+        <a href="#about" class="btn btn-primary">Learn More</a>
+        <a href="#contact" class="btn btn-outline">Get in Touch</a>
+      </div>
+    </div>
+    <div class="">
+      <!-- Replace with your actual photo -->
+      <div class="hero-avatar">
+        <img src="myphoto.jpeg" alt="My Photo">
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ ABOUT ════════════════════════════════ -->
+  <section id="about" class="section">
+    <div class="section-inner">
+      <div class="section-header">
+        <i data-feather="user" class="section-icon"></i>
+        <h2 class="section-title">About Me</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-bio card">
+          <h3>Who I Am</h3>
+          <p>
+            Hi, I'm Malavika MT — an aspiring UI/UX Designer, Graphic Designer, and Frontend Developer based in Kerala, India.
+I'm currently pursuing my B.Tech in Computer Science at Christ College of Engineering, Irinjalakuda, where design and technology intersect in everything I do. I believe great design isn't just about aesthetics — it's about telling the right story, to the right people, in the clearest way possible.
+My journey started with a love for visual communication — designing posters, crafting layouts, and obsessing over typography and color. That evolved into building full user experiences: from wireframes to working prototypes. As the Chief Editor of my college hostel magazine, I manage the entire visual and editorial pipeline, and as part of Team PYLON at Webathon 2025, my team won 2nd place building a scholarship platform from scratch in 8 hours.
+I've competed at hackathons like BeachHack Season 7, volunteered at ThinkerRoot 2025, and earned recognition at TECHLETICS 4.0 for design excellence — because I thrive when creativity meets a deadline.
+My toolkit includes Figma, Adobe Photoshop, Illustrator, HTML/CSS, and Microsoft Office design workflows. Whether it's a pixel-perfect poster, an intuitive app interface, or a compelling presentation deck — I bring the same discipline: think clearly, design intentionally, and deliver something that lands.
+I'm actively looking for internship opportunities where I can contribute, grow, and make things that matter.
+          </p>
+          <p>
+            I believe that without creative imaginationyour just a wrapper of a body with no true soul inside.
+            that's why i always say, it gets <i>Better</i>.
+          </p>
+        </div>
+
+        <div class="about-details card">
+          <h3>Personal Info</h3>
+          <ul class="info-list">
+            <li>
+              <i data-feather="user" class="info-icon"></i>
+              <span class="info-label">Full Name:</span>
+              <span class="info-value">Malavika M.T</span>
+            </li>
+            <li>
+              <i data-feather="calendar" class="info-icon"></i>
+              <span class="info-label">Date of Birth:</span>
+              <span class="info-value">04 july 2007</span>
+            </li>
+            <li>
+              <i data-feather="map-pin" class="info-icon"></i>
+              <span class="info-label">Location:</span>
+              <span class="info-value">Kerala, India</span>
+            </li>
+            <li>
+              <i data-feather="book" class="info-icon"></i>
+              <span class="info-label">Institution:</span>
+              <span class="info-value">Christ College of Engineering, Irinjalakuda</span>
+            </li>
+            <li>
+              <i data-feather="layers" class="info-icon"></i>
+              <span class="info-label">Course:</span>
+              <span class="info-value">B.Tech in Computer Science</span>
+            </li>
+            <li>
+              <i data-feather="mail" class="info-icon"></i>
+              <span class="info-label">Email:</span>
+              <span class="info-value">malavika.mttm@gmail.com</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ ACADEMICS ════════════════════════════ -->
+  <section id="academics" class="section">
+    <div class="section-inner">
+      <div class="section-header">
+        <i data-feather="award" class="section-icon"></i>
+        <h2 class="section-title">Academic Scores</h2>
+      </div>
+
+      <div class="academics-grid">
+
+        <!-- Card 1 -->
+        <div class="academic-card card">
+          <div class="academic-badge">
+            <i data-feather="book-open"></i>
+          </div>
+          <div class="academic-info">
+            <h3>10th Grade (SSLC)</h3>
+            <p class="academic-institution">Your School Name</p>
+            <p class="academic-year">Year: 20XX</p>
+            <div class="academic-score">
+              <span class="score-label">Score / Grade:</span>
+              <span class="score-value">XX% / X.X GPA</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="academic-card card">
+          <div class="academic-badge">
+            <i data-feather="book"></i>
+          </div>
+          <div class="academic-info">
+            <h3>12th Grade (HSE)</h3>
+            <p class="academic-institution">Your School / College Name</p>
+            <p class="academic-year">Year: 20XX</p>
+            <div class="academic-score">
+              <span class="score-label">Score / Grade:</span>
+              <span class="score-value">XX% / X.X GPA</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="academic-card card">
+          <div class="academic-badge">
+            <i data-feather="layers"></i>
+          </div>
+          <div class="academic-info">
+            <h3>Current Degree</h3>
+            <p class="academic-institution">Your College / University</p>
+            <p class="academic-year">Year: 20XX – Present</p>
+            <div class="academic-score">
+              <span class="score-label">CGPA / Semester GPA:</span>
+              <span class="score-value">X.XX</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ PROJECTS ═════════════════════════════ -->
+  <section id="projects" class="section">
+    <div class="section-inner">
+      <div class="section-header">
+        <i data-feather="code" class="section-icon"></i>
+        <h2 class="section-title">Projects</h2>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- Project 1 -->
+        <div class="project-card card">
+          <div class="project-top">
+            <i data-feather="folder" class="project-icon"></i>
+            <div class="project-links">
+              <!-- Add href to your repo/live link -->
+              <a href="#" title="View Code"><i data-feather="github"></i></a>
+              <a href="#" title="Live Demo"><i data-feather="external-link"></i></a>
+            </div>
+          </div>
+          <h3 class="project-title">Project Title One</h3>
+          <p class="project-desc">
+            Describe what this project does, the problem it solves, and what you built.
+            Mention the key features and what you learned while making it.
+          </p>
+          <div class="project-tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card card">
+          <div class="project-top">
+            <i data-feather="folder" class="project-icon"></i>
+            <div class="project-links">
+              <a href="#" title="View Code"><i data-feather="github"></i></a>
+              <a href="#" title="Live Demo"><i data-feather="external-link"></i></a>
+            </div>
+          </div>
+          <h3 class="project-title">Project Title Two</h3>
+          <p class="project-desc">
+            Describe your second project here. Include the purpose, your role,
+            technologies used, and any results or impact it had.
+          </p>
+          <div class="project-tags">
+            <span class="tag">Python</span>
+            <span class="tag">Data Analysis</span>
+            <span class="tag">Pandas</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ HOBBIES ══════════════════════════════ -->
+  <section id="hobbies" class="section">
+    <div class="section-inner">
+      <div class="section-header">
+        <i data-feather="heart" class="section-icon"></i>
+        <h2 class="section-title">Hobbies & Interests</h2>
+      </div>
+
+      <div class="hobbies-grid">
+
+        <div class="hobby-card card">
+          <i data-feather="music" class="hobby-icon"></i>
+          <h4>Music</h4>
+          <p>Replace with your hobby description.</p>
+        </div>
+
+        <div class="hobby-card card">
+          <i data-feather="camera" class="hobby-icon"></i>
+          <h4>Photography</h4>
+          <p>Replace with your hobby description.</p>
+        </div>
+
+        <div class="hobby-card card">
+          <i data-feather="book" class="hobby-icon"></i>
+          <h4>Reading</h4>
+          <p>Replace with your hobby description.</p>
+        </div>
+
+        <div class="hobby-card card">
+          <i data-feather="cpu" class="hobby-icon"></i>
+          <h4>Technology</h4>
+          <p>Replace with your hobby description.</p>
+        </div>
+
+        <div class="hobby-card card">
+          <i data-feather="globe" class="hobby-icon"></i>
+          <h4>Travel</h4>
+          <p>Replace with your hobby description.</p>
+        </div>
+
+        <div class="hobby-card card">
+          <i data-feather="feather" class="hobby-icon"></i>
+          <h4>Writing</h4>
+          <p>Replace with your hobby description.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ CONTACT ══════════════════════════════ -->
+  <section id="contact" class="section">
+    <div class="section-inner">
+      <div class="section-header">
+        <i data-feather="mail" class="section-icon"></i>
+        <h2 class="section-title">Contact Me</h2>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info card">
+          <h3>Let's Connect</h3>
+          <p>Feel free to reach out for collaborations, opportunities, or just a friendly conversation.</p>
+          <ul class="contact-list">
+            <li>
+              <i data-feather="mail" class="contact-icon"></i>
+              <span>your.email@example.com</span>
+            </li>
+            <li>
+              <i data-feather="phone" class="contact-icon"></i>
+              <span>+91 XXXXX XXXXX</span>
+            </li>
+            <li>
+              <i data-feather="map-pin" class="contact-icon"></i>
+              <span>Your City, Kerala, India</span>
+            </li>
+            <li>
+              <i data-feather="linkedin" class="contact-icon"></i>
+              <a href="#">linkedin.com/in/yourprofile</a>
+            </li>
+            <li>
+              <i data-feather="github" class="contact-icon"></i>
+              <a href="#">github.com/yourusername</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="contact-form card">
+          <h3>Send a Message</h3>
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" placeholder="John Doe" />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="john@example.com" />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" placeholder="Your message here..."></textarea>
+          </div>
+          <button class="btn btn-primary" style="width:100%;">Send Message</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ FOOTER ═══════════════════════════════ -->
+  <footer class="footer">
+    <p>© <span id="year"></span> Your Name. Designed & Built by You.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
